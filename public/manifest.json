@@ -1,0 +1,16 @@
+{
+  "name": "ReturnFlow",
+  "short_name": "ReturnFlow",
+  "description": "Returns logistics mobile app prototype",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#e5e5e5",
+  "theme_color": "#f8f6f2",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    }
+  ]
+}
